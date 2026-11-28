@@ -68,7 +68,7 @@ export const projects: Project[] = [
       "Full-stack asset management platform with real-time dashboards. (Ongoing)",
     year: "2026",
     type: "Full Stack",
-    status: "ongoing",
+    status: "live",
     tech: [
       "React",
       "TypeScript",
@@ -79,6 +79,7 @@ export const projects: Project[] = [
     ],
     image: "/projects/d-asset.png",
     featured: true,
+    url: "https://d-assest-system.vercel.app/",
     problem:
       "Organizations managing physical assets lacked a unified, real-time visibility tool. Spreadsheets created inconsistency, and off-the-shelf solutions were overbuilt.",
     process:
